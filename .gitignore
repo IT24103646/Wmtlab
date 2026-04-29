@@ -1,0 +1,61 @@
+# ===== Node / React (Vite) monorepo =====
+
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/build/
+
+# Server/Tooling coverage outputs
+**/coverage/
+**/.nyc_output/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.pid.lock
+
+# Environment files (keep templates)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Vite / bundler caches
+**/.vite/
+**/.cache/
+**/.parcel-cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# ESLint cache
+.eslintcache
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===== Editor / IDE =====
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# JetBrains
+.idea/
+
+# ===== Misc =====
+*.tgz
+*.swp
